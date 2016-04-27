@@ -7,3 +7,6 @@ The current stable version is *_OMDoc1.2_* (see the [OMDoc1.2 Book](http://omdoc
 **[OMDoc1.6](https://github.com/KWARC/OMDoc/wiki/OMDoc1.6)** is the first step towards **[OMDoc2.0](https://github.com/KWARC/OMDoc/wiki/OMDoc2.0)**, this includes radical redesign.
 
 `OMDoc.org` serves as a [community portal](https://github.com/KWARC/OMDoc/wiki/omdocPortal) for the [OMDoc community](https://github.com/KWARC/OMDoc/wiki/Community) and as a clearinghouse for information about OMDoc-based projects and extensions to other sciences. [OMDoc bibliography](http://omdoc.org/pubs.html), [OMDoc Tools and Projects](https://github.com/KWARC/OMDoc/wiki/OMDocToolsProjects)
+
+### Conversion Remark ###
+Pages in this wiki have been converted by [convert_trac.rb](https://gist.github.com/somebox/619537/raw/665729996618d3a3dde71230754670f93142c7d7/convert_trac.rb) from trac. WikiStart is now Home and was manually adjusted.
